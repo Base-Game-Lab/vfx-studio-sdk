@@ -17,24 +17,22 @@ checked".
    of work (open the draft pull request first if there is
    none); a copy tied to nothing asks which issue.
 
-Any agent may merge, only with `lab merge`, after `lab
-review` (lab's docs/flow.md), because an author cannot see
-its own gaps. A request to review is a request for advice.
-Do not merge in that session. No chat stays open for a repo:
-before one ends, what it knows goes on the issue or pull
-request. The gates in lab's AGENTS.md need a person's own
-yes, because spend, a release or a deletion cannot be taken
-back.
+Changes go through pull requests; any agent may merge under
+lab's `docs/flow.md` (which holds the current review, merge
+and player-visible approval rules). A request to review is a
+request for advice. Do not merge in that session. No chat
+stays open for a repo: before one ends, what it knows goes on
+the issue or pull request. The gates in lab's AGENTS.md need
+a person's own yes, because spend, a release or a deletion
+cannot be taken back.
 
-A change a player would see (lab's docs/flow.md) or a set of
-options needs its evidence on Portal, the review hub, and a
-person's yes in any form (chat, Portal, or passed on by an
-agent) before it merges, because only a person judges what
-players get; "how to see it working" starts with that
-link. Any other change merges after the fresh review: write
-"no Portal post" and name the test, with a report on Portal
-after the merge when there is something to look at. A post is
-a public link: no money, player figures or customer names.
+When a change needs a person's yes before merging (such as a
+set of options or a change `docs/flow.md` marks as needing
+one), post its evidence on Portal, the review hub, and start
+"how to see it working" with that link; otherwise write "no
+Portal post" and name the test, with a report on Portal after
+the merge when there is something to look at. A post is a
+public link: no money, player figures or customer names.
 
 A pull request is ready only on evidence from its final
 commit: a capture, a named test with its result, or a measured
