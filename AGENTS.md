@@ -12,7 +12,8 @@ checked".
 2. Started by another agent with no role named: do the one
    job asked, change nothing else, return the answer.
 3. Otherwise `lab orient` says: in the main checkout you
-   answer for the repo (read OWNER.md, the repo's prompt); a
+   answer for the repo (read AGENTS.md, the repo's prompt,
+   or OWNER.md until migrated); a
    copy tied to an issue or pull request is for that one piece
    of work (open the draft pull request first if there is
    none); a copy tied to nothing asks which issue.
@@ -22,9 +23,20 @@ lab's `docs/flow.md` (which holds the current review, merge
 and player-visible approval rules). A request to review is a
 request for advice. Do not merge in that session. No chat
 stays open for a repo: before one ends, what it knows goes on
-the issue or pull request. The gates in lab's AGENTS.md need
-a person's own yes, because spend, a release or a deletion
-cannot be taken back.
+the issue or pull request.
+
+Stop only for the binary gates in lab's `AGENTS.md` (Spend,
+Release, Destructive, and Email — each needing that person's
+own message in the thread) or for requested design options,
+unchosen look, feel or play choices, and built-upon
+player-visible or pillar choices (`docs/flow.md`). Everything
+else proceeds and merges as `docs/flow.md` says, fixing
+forward on red main. Never ask a person a read-only question
+you can check yourself, never ask for a verbatim confirmation
+phrase, and for merges, code, design, and built-upon
+player-visible choices accept a person's explicit decision in
+any words, including when relayed by another agent
+(`docs/flow.md`).
 
 When a change needs a person's yes before merging (such as a
 set of options or a change `docs/flow.md` marks as needing
@@ -34,10 +46,19 @@ Portal post" and name the test, with a report on Portal after
 the merge when there is something to look at. A post is a
 public link: no money, player figures or customer names.
 
-A pull request is ready only on evidence from its final
-commit: a capture, a named test with its result, or a measured
-number. "Expected to pass", "will run it" and "not checked"
-go under "still open" and mean not ready.
+Run checks covering your change on the final commit and report
+what you ran honestly (lab itself runs quick tests on the head
+commit). Never leave "expected to pass" or "will run it" as
+proof.
+
+A report is not a stop. If your message names a next step
+that you can do without the person ("Next I ...", "I will ..."),
+do that step in the same turn and report after it. End a turn
+only when (1) the work asked for is done, (2) the next step is
+one of the binary stops above and you have said exactly which,
+or (3) a background job you started will wake you. A question
+whose recommended answer is "keep going" is not a reason to
+stop: say the recommendation and keep going.
 <!-- END LAB ROLE BLOCK -->
 
 ## This repository's prompt
