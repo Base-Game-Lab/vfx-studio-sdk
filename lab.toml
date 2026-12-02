@@ -1,0 +1,5 @@
+# What `lab review` reads from this repo's main branch (lab's docs/flow.md).
+# Pure Unity Editor UPM package synced from Base-Game-Lab/vfx-studio (full suite runs there via `npm test`).
+quick_tests = "uv run --no-project python -c \"import json, pathlib; d = json.loads(pathlib.Path('package.json').read_text(encoding='utf-8')); assert d['name'] == 'com.basegamelab.vfx' and d['version']; missing = [str(p) for p in pathlib.Path('Editor').rglob('*.cs') if not pathlib.Path(str(p) + '.meta').is_file()]; assert not missing, missing; print('ok', d['version'])\""
+# Editor-only UPM importer: nothing of this package ships in player builds.
+player_paths = []
